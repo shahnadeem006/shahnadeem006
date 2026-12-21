@@ -4,8 +4,7 @@
 
 I'm a finance professional (M.Com, Diploma in MBA) with **10+ years** of experience turning messy public-sector data into clear financial models, dashboards and reports for senior decision-makers. I'm currently a **Transport Economist / PPP & Financial Expert at Palladium Group**, working on government transport projects in Jammu & Kashmir.
 
-📍 Srinagar, India · 🌍 Open to roles in India, UAE, Saudi Arabia and Qatar, and to remote work
-
+📍 Srinagar, India ·
 ---
 
 ## 💼 What I do
