@@ -42,6 +42,16 @@ I'm a finance professional (M.Com, Diploma in MBA) with **10+ years** of experie
 - Business Analysis Foundations (IIBA) · Career Essentials in Business Analysis (Microsoft & LinkedIn)
 - Data Science Fundamentals (Cisco) · Scrum Fundamentals · Professional Certificate in ERP
 
+## 📊 Dashboard portfolio
+
+PDF snapshots of dashboards I built, all with dummy data: **[see the portfolio →](https://github.com/shahnadeem006/dashboards)**
+
+- [Foodgrain costing model](https://github.com/shahnadeem006/dashboards/blob/main/foodgrain-costing.pdf): scheme-wise cost model with Centre / UT cost sharing
+- [Vehicle testing centre: demand & viability](https://github.com/shahnadeem006/dashboards/blob/main/icc-samba-vehicle-hub.pdf): PPP demand projection and financial viability
+- [Programme progress tracker](https://github.com/shahnadeem006/dashboards/blob/main/transport-progress.pdf): M&E / MIS tracker with monthly report
+- [City bus routes analysis](https://github.com/shahnadeem006/dashboards/blob/main/bus-routes.pdf): data cleaning and route profiling
+- [Census sheet reconciliation](https://github.com/shahnadeem006/dashboards/blob/main/census-sheet-comparison.pdf): data-quality checks between two registers
+
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-faisalnadeem006-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faisalnadeem006/)
