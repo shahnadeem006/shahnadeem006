@@ -51,6 +51,8 @@ PDF snapshots of dashboards I built, all with dummy data: **[see the portfolio �
 - [Programme progress tracker](https://github.com/shahnadeem006/dashboards/blob/main/transport-progress.pdf): M&E / MIS tracker with monthly report
 - [Census sheet reconciliation](https://github.com/shahnadeem006/dashboards/blob/main/census-sheet-comparison.pdf): data-quality checks between two registers
 
+> 💼 **Need similar dashboards and analysis for your project or business?** [Connect with me on LinkedIn](https://www.linkedin.com/in/faisalnadeem006/)
+
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-faisalnadeem006-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faisalnadeem006/)
