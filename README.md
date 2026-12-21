@@ -47,7 +47,7 @@ I'm a finance professional (M.Com, Diploma in MBA) with **10+ years** of experie
 PDF snapshots of dashboards I built, all with dummy data: **[see the portfolio →](https://github.com/shahnadeem006/dashboards)**
 
 - [Foodgrain costing model](https://github.com/shahnadeem006/dashboards/blob/main/foodgrain-costing.pdf): scheme-wise cost model with Centre / UT cost sharing
-- [Vehicle testing centre: demand & viability](https://github.com/shahnadeem006/dashboards/blob/main/icc-samba-vehicle-hub.pdf): PPP demand projection and financial viability
+- [Vehicle Demand Hub for ATS](https://github.com/shahnadeem006/dashboards/blob/main/vehicle-demand-hub-ats.pdf): PPP demand projection and financial viability
 - [Programme progress tracker](https://github.com/shahnadeem006/dashboards/blob/main/transport-progress.pdf): M&E / MIS tracker with monthly report
 - [City bus routes analysis](https://github.com/shahnadeem006/dashboards/blob/main/bus-routes.pdf): data cleaning and route profiling
 - [Census sheet reconciliation](https://github.com/shahnadeem006/dashboards/blob/main/census-sheet-comparison.pdf): data-quality checks between two registers
